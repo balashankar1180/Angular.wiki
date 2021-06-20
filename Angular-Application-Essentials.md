@@ -1,0 +1,1 @@
+1. Components are the building blocks that compose an application.
